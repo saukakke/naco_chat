@@ -1,0 +1,1 @@
+export default { content: ['./resources/**/*.jsx','./resources/**/*.js','./resources/**/*.php'], theme: { extend: { colors: { naco: { 900: '#123c2d', 700: '#1d6248', 100: '#e7f2ec' } } } }, plugins: [] };
